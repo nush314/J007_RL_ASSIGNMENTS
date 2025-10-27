@@ -1,0 +1,13 @@
+# RTDP vs MCTS Comparison (Task 4)
+
+## Behavior on Default GridWorld:
+
+RTDP learns a value function incrementally across episodes, 
+showing improvement over time as epsilon decays and values 
+converge (early episodes ~27-40 steps, later episodes ~9-15 steps).
+MCTS performs independent searches without learning between episodes, 
+providing more consistent but variable performance (13-47 steps). 
+RTDP is more sample-efficient for repeated planning from the same start state,
+ while MCTS is better for one-shot decisions from novel states. 
+ Both handle the stochastic transitions (slip=0.2) effectively through expectation-based updates
+ (RTDP) and sampling-based simulation (MCTS).
